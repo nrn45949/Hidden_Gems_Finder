@@ -41,9 +41,9 @@ Average price: gems $16.59 vs most-owned $17.00.
 ## AI Use Disclosure
 I used AI tools: Yes
 Tools: Claude, Google Gemini
-What I asked: Based off my question and sub-questions, draft the notebooks basic code.
+What I asked: Based on my question and sub-questions, draft the notebook's code.
 What I added, changed, or fixed in the AI's output: The app idea, the user, the decision, and all three sub-questions are my own, from my proposal. I decided to use CheapShark as the outside tool and set the gem thresholds (90% or higher positive reviews and 1,000,000 or fewer owners). I ran the notebook, reviewed the output to make sure it made sense, and fixed a bug myself: find_gems left the appid column out of its result, so the CheapShark lookup crashed with a KeyError when it tried to find each game by its Steam app ID. I added "appid" to the columns find_gems returns, and added a check so the program does not crash when CheapShark has no deal for a game.
-What I designed and wrote entirely myself: The Hidden Gems Finder idea. I wanted to create something that was more original and maybe not as thought about.
+What I designed and wrote entirely myself: the project idea, the sub-questions, and the recommendation.
 I understand every line of code I am submitting: Yes
 
 ## Author
